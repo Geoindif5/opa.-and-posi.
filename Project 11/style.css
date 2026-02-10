@@ -1,0 +1,33 @@
+body{
+    background-color: rgb(3, 5, 31);
+    color: rgb(253, 255, 147);
+}
+h1.q{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 50px;
+}
+a{
+    color: rgb(255, 169, 56);
+    font-size: 17px;
+}
+a:hover{
+    color:rgb(248, 120, 0);
+}
+div.w{
+    position: fixed;
+}
+div.s{
+    position: relative;
+    background-color: rgb(2, 20, 54);
+    width: 250px;
+    padding: 10px;
+    border-radius: 10px;
+    color: rgb(0, 255, 255);
+    opacity: 0.8;
+}
+h3{
+    color: rgb(255, 244, 86);
+}
+h1.y{
+    color: rgb(248, 183, 3);
+}
